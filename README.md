@@ -2,7 +2,7 @@
 
 An interactive LLM Evaluation & Inference Telemetry Dashboard built with Python, Streamlit, Groq API, and Plotly. This tool enables AI engineers to measure real-time inference latency metrics and evaluate Retrieval-Augmented Generation (RAG) outputs using an automated LLM-as-a-Judge pipeline.
 
-![Demo Preview](demo.png)
+![Demo Preview](demo.png?v=2)
 
 ---
 
